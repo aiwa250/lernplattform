@@ -55,6 +55,21 @@ Angelehnt an das Original:
 - Pill-Buttons mit 999 px Radius, Karten mit 8 px Radius auf `#f2f7f3`
 - Verlaufskarte im Footer, `container-wide` mit max. 1920 px
 
+## Animationen
+
+Alles ohne Bibliothek, `assets/js/motion.js`:
+
+- **Lernpfad auf der Startseite:** Der SVG-Pfad zeichnet sich beim Scrollen (`stroke-dashoffset`, berechnet über
+  `getTotalLength()`), ein Marker folgt der Linie über `getPointAtLength()` und `getScreenCTM()` – pro Scroll-Frame
+  per `requestAnimationFrame` gedrosselt.
+- **Reveal:** `[data-reveal]`-Elemente blenden beim Eintritt in den Viewport ein (`IntersectionObserver`), Staffelung
+  über `--reveal-delay`.
+- **Hero:** Titel und Bild laufen einmalig ein (CSS-`@keyframes`).
+- **Fallbacks:** ohne JavaScript bleibt alles sichtbar (die `.js`-Klasse wird erst in `motion.js` gesetzt);
+  bei `prefers-reduced-motion: reduce` wird der Pfad sofort vollständig gezeichnet und jede Animation abgeschaltet.
+
+Unter 980 px Breite ersetzt eine vertikale Stationsliste den gezeichneten Pfad.
+
 ## Funktionales
 
 - **Fortschritt:** pro Kapitel abhakbar, gespeichert in `localStorage` (`glvideo.progress.v1`)

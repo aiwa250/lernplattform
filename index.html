@@ -58,8 +58,102 @@
 
         <div>
           <section class="container">
+            <div class="lernpfad" data-path-motion>
+              <div class="lernpfad__head" data-reveal>
+                <p class="eyebrow">Lernpfad</p>
+                <h2 class="h2">Vier Stufen, ein Pfad – vom ersten Clip bis zur ganzen Produktion</h2>
+                <p class="lead">
+                  Die Linie zeichnet sich, während du scrollst, und der Punkt folgt ihr. Jede Station ist ein Kurs;
+                  du kannst an jeder einsteigen.
+                </p>
+              </div>
+
+              <div class="lernpfad__stage">
+                <svg
+                  class="lernpfad__svg"
+                  viewBox="0 0 1200 320"
+                  role="img"
+                  aria-label="Lernpfad mit vier Stationen: Einfaches Video, Mittleres Video, Schweres Video, Full Production Prozess"
+                >
+                  <defs>
+                    <linearGradient id="lernpfadGrad" x1="0" y1="1" x2="1" y2="0">
+                      <stop offset="0%" stop-color="#047edf" />
+                      <stop offset="100%" stop-color="#06e8bd" />
+                    </linearGradient>
+                  </defs>
+                  <path
+                    class="lernpfad__track"
+                    d="M 110 240 C 210 240 250 90 360 90 C 470 90 510 240 620 240 C 730 240 770 90 880 90 C 960 90 1010 140 1060 175"
+                  />
+                  <path
+                    class="lernpfad__line"
+                    data-path-line
+                    d="M 110 240 C 210 240 250 90 360 90 C 470 90 510 240 620 240 C 730 240 770 90 880 90 C 960 90 1010 140 1060 175"
+                  />
+                </svg>
+
+                <span class="lernpfad__marker" data-path-marker aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M8 5v14l11-7z" /></svg>
+                </span>
+
+                <ol class="lernpfad__nodes">
+                  <li>
+                    <a class="pfad-node" style="--x: 9.17%; --y: 75%; --dy: -48px" href="kurs.html?kurs=einfaches-video">
+                      <span class="pfad-node__num">1</span>
+                      <span class="pfad-node__label">Einfaches Video<em>Erstes eigenes Video</em></span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="pfad-node" style="--x: 30%; --y: 28%; --dy: 48px" href="kurs.html?kurs=mittleres-video">
+                      <span class="pfad-node__num">2</span>
+                      <span class="pfad-node__label">Mittleres Video<em>Storyboard und Bildgestaltung</em></span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="pfad-node" style="--x: 51.67%; --y: 75%; --dy: -48px" href="kurs.html?kurs=schweres-video">
+                      <span class="pfad-node__num">3</span>
+                      <span class="pfad-node__label">Schweres Video<em>Selbständig posten</em></span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="pfad-node" style="--x: 73.33%; --y: 28%; --dy: 48px" href="kurs.html?kurs=full-production">
+                      <span class="pfad-node__num">4</span>
+                      <span class="pfad-node__label">Full Production<em>Alles als ein Ablauf</em></span>
+                    </a>
+                  </li>
+                </ol>
+              </div>
+
+              <ol class="lernpfad__mobile">
+                <li>
+                  <span class="pfad-node__num">1</span>
+                  <a href="kurs.html?kurs=einfaches-video">Einfaches Video</a>
+                  <span class="pfad-node__label"><em>Erstes eigenes Video</em></span>
+                </li>
+                <li>
+                  <span class="pfad-node__num">2</span>
+                  <a href="kurs.html?kurs=mittleres-video">Mittleres Video</a>
+                  <span class="pfad-node__label"><em>Storyboard und Bildgestaltung</em></span>
+                </li>
+                <li>
+                  <span class="pfad-node__num">3</span>
+                  <a href="kurs.html?kurs=schweres-video">Schweres Video</a>
+                  <span class="pfad-node__label"><em>Selbständig posten</em></span>
+                </li>
+                <li>
+                  <span class="pfad-node__num">4</span>
+                  <a href="kurs.html?kurs=full-production">Full Production Prozess</a>
+                  <span class="pfad-node__label"><em>Alles als ein Ablauf</em></span>
+                </li>
+              </ol>
+            </div>
+          </section>
+        </div>
+
+        <div>
+          <section class="container">
             <div class="section-narrow">
-              <div class="section-head">
+              <div class="section-head" data-reveal>
                 <h2 class="h2">Wo du gerade stehst</h2>
                 <p class="lead">Dein Fortschritt wird lokal gespeichert – ohne Konto, ohne Anmeldung.</p>
               </div>
@@ -74,9 +168,9 @@
         <div>
           <section class="container">
             <div class="stack" style="gap: 34px">
-              <div class="section-head section-head--wide">
+              <div class="section-head section-head--wide" data-reveal>
                 <p class="eyebrow">Lernpfad</p>
-                <h2 class="h2">Vier Stufen – vom ersten Clip bis zur vollständigen Produktion</h2>
+                <h2 class="h2">Die vier Stufen im Detail</h2>
                 <p class="lead">
                   Jede Stufe endet mit einem eigenen Werk. Du kannst unten einsteigen, wo dein Vorwissen aufhört, und
                   jede Stufe einzeln abschliessen.
@@ -90,7 +184,7 @@
         <div>
           <section class="container">
             <div class="stack" style="gap: 34px">
-              <div class="section-head section-head--wide">
+              <div class="section-head section-head--wide" data-reveal>
                 <p class="eyebrow">Aktuelles</p>
                 <h2 class="h2">Neue Übungen, Beispiele und Termine</h2>
                 <p class="lead">
@@ -106,7 +200,7 @@
         <div>
           <section class="container">
             <div class="two-col">
-              <div class="stack" style="gap: 18px">
+              <div class="stack" style="gap: 18px" data-reveal>
                 <p class="eyebrow">Kursaufbau</p>
                 <h2 class="h2">Ein Kurs, der nach dem Kirkpatrick-Modell geprüft wird</h2>
                 <p class="lead">
@@ -146,5 +240,6 @@
     <div id="site-footer"></div>
     <script src="assets/js/data.js"></script>
     <script src="assets/js/app.js"></script>
+    <script src="assets/js/motion.js"></script>
   </body>
 </html>
