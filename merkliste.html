@@ -7,21 +7,28 @@
     <meta name="description" content="Gemerkte Lektionen und Lernfortschritt der Greenlight Akademie." />
     <link rel="stylesheet" href="assets/css/styles.css" />
   </head>
-  <body data-page="merkliste" class="page">
-    <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <body class="page" data-page="merkliste">
+    <a class="skip" href="#main">Zum Inhalt springen</a>
     <div id="site-header"></div>
 
     <main id="main">
-      <section class="container" style="padding-top: 50px">
-        <nav class="breadcrumb" aria-label="Brotkrumen"><a href="index.html">Start</a><span>›</span><span>Merkliste</span></nav>
-        <h1 class="h1" style="color: var(--blue-900); margin-top: 20px">Deine Merkliste</h1>
-        <div id="merkliste-inhalt" style="margin-top: 16px"></div>
+      <section class="section section--tight">
+        <div class="shell stack stack--18">
+          <div>
+            <p class="eyebrow">Merkliste</p>
+            <h1 class="display" style="font-size: clamp(1.8rem, 3.2vw, 2.6rem); margin-top: 10px">Was du behalten willst</h1>
+            <p class="lead" style="margin-top: 10px">
+              Lektionen zum Nachschauen, mit Kapitelstand. Der Gesamtfortschritt steht darüber.
+            </p>
+          </div>
+          <div id="merkliste-inhalt"></div>
+        </div>
       </section>
     </main>
 
     <div id="site-footer"></div>
     <script src="assets/js/data.js"></script>
     <script src="assets/js/app.js"></script>
-    <script src="assets/js/motion.js"></script>
+    <script src="assets/js/path.js"></script>
   </body>
 </html>
