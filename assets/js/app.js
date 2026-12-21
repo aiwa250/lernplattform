@@ -298,7 +298,7 @@
     var total = countKapitel(kurs);
     var done = doneKapitel(kurs);
     return (
-      '<a class="kurs-card" href="kurs.html?kurs=' + kurs.slug + '">' +
+      '<a class="kurs-card" href="kurs.html?kurs=' + kurs.slug + '" data-reveal>' +
       '<div class="kurs-card__stufe"><span class="tag">' +
       kurs.stufe +
       "</span><span>" +
@@ -333,7 +333,7 @@
           return (
             '<article class="card card--' +
             a.farbe +
-            '"><div class="card__top"><div class="card__body"><h3 class="h3">' +
+            '" data-reveal><div class="card__top"><div class="card__body"><h3 class="h3">' +
             a.titel +
             "</h3><p>" +
             a.text +
@@ -456,7 +456,7 @@
             })
             .join("");
           return (
-            '<article class="modul"><div class="modul__head"><div><p class="modul__index">MODUL ' +
+            '<article class="modul" data-reveal><div class="modul__head"><div><p class="modul__index">MODUL ' +
             (mi + 1) +
             '</p><h3 class="h3">' +
             m.titel +
@@ -504,7 +504,7 @@
         var typ = k.typ || "theorie";
         var done = isDone(kurs.slug, lektion.slug, i);
         return (
-          '<section class="chapter" id="kapitel-' + (i + 1) + '">' +
+          '<section class="chapter" data-reveal id="kapitel-' + (i + 1) + '">' +
           '<div class="chapter__head"><p class="chapter__kicker">Kapitel ' + (i + 1) + ' von ' + lektion.kapitel.length + "</p>" +
           '<h2 class="h2">' + k.titel + "</h2>" +
           '<span class="tag tag--' + typ + '">' + (TYP_LABEL[typ] || typ) + "</span></div>" +
@@ -646,7 +646,7 @@
       akt.innerHTML = (window.AKTIVITAETEN || [])
         .map(function (a) {
           return (
-            '<article class="card card--white"><div class="card__top"><div class="card__body">' +
+            '<article class="card card--white" data-reveal><div class="card__top"><div class="card__body">' +
             '<span class="tag">' + a.dauer + "</span><h3 class=\"h3\">" + a.titel + "</h3><p class=\"small\">" + a.text +
             "</p></div></div></article>"
           );
@@ -666,7 +666,7 @@
           })
           .join("");
         return (
-          '<article class="kirk__card"><p class="kirk__level">' + k.ebene + '</p><h3 class="h3">' + k.titel +
+          '<article class="kirk__card" data-reveal><p class="kirk__level">' + k.ebene + '</p><h3 class="h3">' + k.titel +
           '</h3><p>' + k.kurz + "</p><dl>" + rows + "</dl></article>"
         );
       })
