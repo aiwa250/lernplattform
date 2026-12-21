@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kurse – Greenlight Akademie</title>
+    <meta name="description" content="Alle Kurse der Greenlight Akademie: Einfaches Video, Mittleres Video, Schweres Video und Full Production Prozess." />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="kurse" class="page">
+    <a class="skip-link" href="#main">Zum Inhalt springen</a>
+    <div id="site-header"></div>
+
+    <main id="main">
+      <div class="section-stack" style="padding-top: 50px">
+        <div>
+          <section class="container">
+            <div class="stack" style="gap: 24px">
+              <nav class="breadcrumb" aria-label="Brotkrumen"><a href="index.html">Start</a><span>›</span><span>Kurse</span></nav>
+              <h1 class="h1" style="color: var(--blue-900); max-width: 900px">Kurse für Videoproduktion</h1>
+              <p class="lead" style="max-width: 70ch">
+                Vier Stufen, die aufeinander aufbauen. Jede Stufe enthält Module mit Lektionen und Kapiteln: Theorie,
+                Beispiel, Übung und Zusammenfassung – in dieser Reihenfolge.
+              </p>
+
+              <div class="filter-bar">
+                <input
+                  class="filter-bar__search"
+                  id="kurse-search"
+                  type="search"
+                  placeholder="Kurs, Modul oder Lektion suchen (z. B. Storyboard, Hook, Licht)"
+                  aria-label="Kurse durchsuchen"
+                />
+                <button type="button" class="chip" data-stufe="alle" aria-pressed="true">Alle</button>
+                <button type="button" class="chip" data-stufe="Einfaches Video" aria-pressed="false">Einfach</button>
+                <button type="button" class="chip" data-stufe="Mittleres Video" aria-pressed="false">Mittel</button>
+                <button type="button" class="chip" data-stufe="Schweres Video" aria-pressed="false">Schwer</button>
+                <button type="button" class="chip" data-stufe="Full Production Prozess" aria-pressed="false">Full Production</button>
+              </div>
+
+              <div class="card-grid card-grid--2" id="kurse-grid"></div>
+            </div>
+          </section>
+        </div>
+
+        <div>
+          <section class="container">
+            <div class="two-col">
+              <div class="stack" style="gap: 16px">
+                <h2 class="h2">Nicht sicher, wo einsteigen?</h2>
+                <p class="lead">
+                  Wenn du noch nie ein Video geschnitten hast, beginne bei Stufe 1. Wer schon Reels dreht, aber keine
+                  Storyboards baut, steigt bei Stufe 2 ein. Stufe 3 setzt voraus, dass du ein Video selbstständig
+                  fertigstellen kannst.
+                </p>
+                <a class="btn btn--secondary btn--sm" href="kursaufbau.html" style="align-self: flex-start">
+                  Lernziele im Detail
+                </a>
+              </div>
+              <div class="card card--teal" style="gap: 16px">
+                <div class="card__body">
+                  <h3 class="h3">Empfohlene Reihenfolge</h3>
+                  <ol class="prose" style="gap: 8px; font-size: 0.9375rem; padding-left: 20px; list-style: decimal">
+                    <li>Einfaches Video – Filmidee und erstes Werk</li>
+                    <li>Mittleres Video – Storyboard und Bildgestaltung</li>
+                    <li>Schweres Video – Technik, Ton, Schnitt, Posting</li>
+                    <li>Full Production Prozess – alles als ein Ablauf</li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
