@@ -3,244 +3,117 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Greenlight Akademie – Lernplattform für Videoproduktion</title>
+    <title>Greenlight Akademie: Lernpfad Videoproduktion</title>
     <meta
       name="description"
-      content="Lernplattform für Videoproduktion: Filmidee, Konzept, Storyboard, Bildgestaltung, Ton, Schnitt und Distribution – in vier Stufen mit Übungen für Handy und Kamera."
+      content="Lernplattform für Videoproduktion: vier Stufen als ein Pfad, mit Filmidee, Konzept, Storyboard, Bildgestaltung, Ton, Schnitt und Distribution. Fortschritt bleibt sichtbar."
     />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="stylesheet" href="assets/css/styles.css" />
   </head>
-  <body data-page="home" class="page">
-    <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <body class="page" data-page="index">
+    <a class="skip" href="#main">Zum Inhalt springen</a>
     <div id="site-header"></div>
 
     <main id="main">
-      <div class="section-stack">
-        <section class="hero">
-          <div class="hero__inner">
-            <h1 class="h1 hero__title">
-              Videoproduktion lernen – von der ersten Idee bis zum fertigen
-              <span class="accent-turquoise">Post</span>
+      <section class="hero">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="shell">
+          <div class="hero__top hero-in">
+            <p class="eyebrow">Lernpfad Videoproduktion</p>
+            <h1 class="display">
+              Von der Filmidee bis zum fertigen <span class="grad-text">Post</span>
             </h1>
-            <div class="hero__media">
-              <svg viewBox="0 0 360 315" width="352" height="308" role="img" aria-label="Illustration: Videorahmen mit Play-Taste">
-                <defs>
-                  <linearGradient id="heroGrad" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0%" stop-color="#047edf" />
-                    <stop offset="100%" stop-color="#06e8bd" />
-                  </linearGradient>
-                </defs>
-                <rect x="12" y="28" width="336" height="240" rx="20" fill="url(#heroGrad)" opacity="0.14" />
-                <rect x="36" y="52" width="288" height="192" rx="14" fill="none" stroke="url(#heroGrad)" stroke-width="3" />
-                <circle cx="180" cy="148" r="34" fill="#fff" />
-                <circle cx="180" cy="148" r="34" fill="none" stroke="url(#heroGrad)" stroke-width="3" />
-                <path d="M171 133l24 15-24 15z" fill="#1e4557" />
-                <rect x="36" y="244" width="288" height="10" rx="5" fill="#1e4557" opacity="0.12" />
-                <rect x="36" y="244" width="178" height="10" rx="5" fill="url(#heroGrad)" />
-                <circle cx="252" cy="88" r="7" fill="#06e8bd" />
-                <path d="M74 288h96M74 300h56" stroke="#1e4557" stroke-width="8" stroke-linecap="round" opacity="0.12" />
-                <path d="M232 288h54" stroke="#1e4557" stroke-width="8" stroke-linecap="round" opacity="0.12" />
-              </svg>
-              <a class="cta-large" href="kurse.html">
-                <span>Lernpfad starten</span>
-                <span class="cta-large__icon">
-                  <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M5 12h14" />
-                    <path d="M13 18l6-6" />
-                    <path d="M13 6l6 6" />
-                  </svg>
-                </span>
-              </a>
-            </div>
+            <p class="lead">
+              Vier Stufen, ein Pfad. Jede Station zeigt, was du kannst und was als Nächstes kommt. Dein Fortschritt
+              wird gezeichnet, nicht behauptet.
+            </p>
+            <div class="hero__actions" id="hero-cta"></div>
           </div>
-        </section>
+          <div class="hero__path" id="hero-path"></div>
+        </div>
+      </section>
 
-        <div>
-          <section class="container">
-            <div class="lernpfad" data-path-motion>
-              <div class="lernpfad__head" data-reveal>
-                <p class="eyebrow">Lernpfad</p>
-                <h2 class="h2">Vier Stufen, ein Pfad – vom ersten Clip bis zur ganzen Produktion</h2>
-                <p class="lead">
-                  Die Linie zeichnet sich, während du scrollst, und der Punkt folgt ihr. Jede Station ist ein Kurs;
-                  du kannst an jeder einsteigen.
+      <section class="section" id="fortschritt" style="padding-top: clamp(28px, 4vw, 52px)">
+        <div class="shell">
+          <div class="split split--aside">
+            <div class="stack stack--18">
+              <div>
+                <h2 class="h2">Dein Stand, jederzeit sichtbar</h2>
+                <p class="lead" style="margin-top: 10px">
+                  Kapitel abhaken, Pfad füllt sich. Alles bleibt lokal auf deinem Gerät, ohne Konto.
                 </p>
               </div>
-
-              <div class="lernpfad__stage">
-                <svg
-                  class="lernpfad__svg"
-                  viewBox="0 0 1200 320"
-                  preserveAspectRatio="none"
-                  role="img"
-                  aria-label="Lernpfad mit vier Stationen: Einfaches Video, Mittleres Video, Schweres Video, Full Production Prozess"
-                >
-                  <defs>
-                    <linearGradient id="lernpfadGrad" x1="0" y1="1" x2="1" y2="0">
-                      <stop offset="0%" stop-color="#047edf" />
-                      <stop offset="100%" stop-color="#06e8bd" />
-                    </linearGradient>
-                  </defs>
-                  <path
-                    class="lernpfad__track"
-                    d="M 110 240 C 210 240 250 90 360 90 C 470 90 510 240 620 240 C 730 240 770 90 880 90 C 960 90 1010 140 1060 175"
-                  />
-                  <path
-                    class="lernpfad__line"
-                    data-path-line
-                    d="M 110 240 C 210 240 250 90 360 90 C 470 90 510 240 620 240 C 730 240 770 90 880 90 C 960 90 1010 140 1060 175"
-                  />
-                </svg>
-
-                <span class="lernpfad__marker" data-path-marker aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M8 5v14l11-7z" /></svg>
-                </span>
-
-                <ol class="lernpfad__nodes">
-                  <li>
-                    <a class="pfad-node" style="--x: 9.17%; --y: 75%; --dy: -48px" href="kurs.html?kurs=einfaches-video">
-                      <span class="pfad-node__num">1</span>
-                      <span class="pfad-node__label">Einfaches Video<em>Erstes eigenes Video</em></span>
-                    </a>
-                  </li>
-                  <li>
-                    <a class="pfad-node" style="--x: 30%; --y: 28%; --dy: 48px" href="kurs.html?kurs=mittleres-video">
-                      <span class="pfad-node__num">2</span>
-                      <span class="pfad-node__label">Mittleres Video<em>Storyboard und Bildgestaltung</em></span>
-                    </a>
-                  </li>
-                  <li>
-                    <a class="pfad-node" style="--x: 51.67%; --y: 75%; --dy: -48px" href="kurs.html?kurs=schweres-video">
-                      <span class="pfad-node__num">3</span>
-                      <span class="pfad-node__label">Schweres Video<em>Selbständig posten</em></span>
-                    </a>
-                  </li>
-                  <li>
-                    <a class="pfad-node" style="--x: 73.33%; --y: 28%; --dy: 48px" href="kurs.html?kurs=full-production">
-                      <span class="pfad-node__num">4</span>
-                      <span class="pfad-node__label">Full Production<em>Alles als ein Ablauf</em></span>
-                    </a>
-                  </li>
-                </ol>
-              </div>
-
-              <ol class="lernpfad__mobile">
-                <li>
-                  <span class="pfad-node__num">1</span>
-                  <a href="kurs.html?kurs=einfaches-video">Einfaches Video</a>
-                  <span class="pfad-node__label"><em>Erstes eigenes Video</em></span>
-                </li>
-                <li>
-                  <span class="pfad-node__num">2</span>
-                  <a href="kurs.html?kurs=mittleres-video">Mittleres Video</a>
-                  <span class="pfad-node__label"><em>Storyboard und Bildgestaltung</em></span>
-                </li>
-                <li>
-                  <span class="pfad-node__num">3</span>
-                  <a href="kurs.html?kurs=schweres-video">Schweres Video</a>
-                  <span class="pfad-node__label"><em>Selbständig posten</em></span>
-                </li>
-                <li>
-                  <span class="pfad-node__num">4</span>
-                  <a href="kurs.html?kurs=full-production">Full Production Prozess</a>
-                  <span class="pfad-node__label"><em>Alles als ein Ablauf</em></span>
-                </li>
-              </ol>
+              <div id="home-stats"></div>
             </div>
-          </section>
+            <div id="fortschritt-panel"></div>
+          </div>
         </div>
+      </section>
 
-        <div>
-          <section class="container">
-            <div class="section-narrow">
-              <div class="section-head" data-reveal>
-                <h2 class="h2">Wo du gerade stehst</h2>
-                <p class="lead">Dein Fortschritt wird lokal gespeichert – ohne Konto, ohne Anmeldung.</p>
-              </div>
-              <div id="home-fortsetzen" style="width: 100%"></div>
-              <a class="btn btn--secondary btn--sm" href="merkliste.html">
-                Merkliste öffnen
-              </a>
-            </div>
-          </section>
+      <section class="section section--surface">
+        <div class="shell stack stack--18">
+          <div>
+            <p class="eyebrow">Drei Ideen, die alles tragen</p>
+            <h2 class="h2">Idee vor Technik, Übung vor Theorie, Pfad vor Plan</h2>
+          </div>
+          <div class="grid grid--3">
+            <article class="panel stack stack--10" data-reveal>
+              <span class="tag tag--theorie">Konzept</span>
+              <h3 class="h3">Aufbau, Zeit, Überraschung</h3>
+              <p class="small muted">
+                Jede Geschichte braucht Frage, Offenhalten und Antwort. Wer diese drei Teile trennt, produziert Bilder
+                statt Videos.
+              </p>
+              <a class="small" style="font-weight: 700; color: var(--blue)" href="lektion.html?kurs=einfaches-video&amp;lektion=filmidee">Filmidee ansehen</a>
+            </article>
+            <article class="panel stack stack--10" data-reveal>
+              <span class="tag tag--theorie">Storyboard</span>
+              <h3 class="h3">Fünf Einstellungen reichen</h3>
+              <p class="small muted">
+                Detail, Totale, halbnah, über die Schulter, Reaktion: damit lässt sich jede Szene planen und schneiden.
+              </p>
+              <a class="small" style="font-weight: 700; color: var(--blue)" href="lektion.html?kurs=mittleres-video&amp;lektion=storyboard">Storyboard ansehen</a>
+            </article>
+            <article class="panel stack stack--10" data-reveal>
+              <span class="tag tag--uebung">Übung</span>
+              <h3 class="h3">Zehn Minuten, ein eigener Clip</h3>
+              <p class="small muted">
+                Sitznachbar, Satz, Handy, drei Takes. Der schnellste Weg zum ersten eigenen Video.
+              </p>
+              <a class="small" style="font-weight: 700; color: var(--blue)" href="lektion.html?kurs=einfaches-video&amp;lektion=filmidee">Übung starten</a>
+            </article>
+          </div>
         </div>
+      </section>
 
-        <div>
-          <section class="container">
-            <div class="stack" style="gap: 34px">
-              <div class="section-head section-head--wide" data-reveal>
-                <p class="eyebrow">Lernpfad</p>
-                <h2 class="h2">Die vier Stufen im Detail</h2>
-                <p class="lead">
-                  Jede Stufe endet mit einem eigenen Werk. Du kannst unten einsteigen, wo dein Vorwissen aufhört, und
-                  jede Stufe einzeln abschliessen.
-                </p>
-              </div>
-              <div class="card-grid card-grid--2" id="home-stufen"></div>
-            </div>
-          </section>
+      <section class="section">
+        <div class="shell stack stack--18">
+          <div>
+            <p class="eyebrow">Aktuelles</p>
+            <h2 class="h2">Neue Übungen, Beispiele, Termine</h2>
+          </div>
+          <div class="grid grid--3" id="home-aktuelles"></div>
         </div>
+      </section>
 
-        <div>
-          <section class="container">
-            <div class="stack" style="gap: 34px">
-              <div class="section-head section-head--wide" data-reveal>
-                <p class="eyebrow">Aktuelles</p>
-                <h2 class="h2">Neue Übungen, Beispiele und Termine</h2>
-                <p class="lead">
-                  Alles, was sich in der Akademie ändert: überarbeitete Lektionen, neue Referenzvideos und die
-                  Abgabetermine der Erfolgskontrolle.
-                </p>
-              </div>
-              <div class="card-grid card-grid--3" id="home-aktuelles"></div>
+      <section class="section section--tight">
+        <div class="shell">
+          <div class="panel panel--grad row" style="justify-content: space-between; gap: 20px" data-reveal>
+            <div>
+              <h2 class="h2" style="font-size: 1.4rem">Alle vier Stufen als ein Ablauf</h2>
+              <p class="small" style="color: var(--ink-soft); max-width: 52ch">
+                Konzept, Storyboard, Bildgestaltung, Planung, Dreh, Postproduktion, Export, Distribution.
+              </p>
             </div>
-          </section>
+            <a class="btn btn--primary btn--md" href="kurs.html?kurs=full-production">Full Production ansehen</a>
+          </div>
         </div>
-
-        <div>
-          <section class="container">
-            <div class="two-col">
-              <div class="stack" style="gap: 18px" data-reveal>
-                <p class="eyebrow">Kursaufbau</p>
-                <h2 class="h2">Ein Kurs, der nach dem Kirkpatrick-Modell geprüft wird</h2>
-                <p class="lead">
-                  Jede Stufe hat ein messbares Lernziel und einen Nachweis. Reaktion, Lernen, Verhalten und Ergebnis
-                  werden getrennt erhoben – so siehst du, was wirklich hängen bleibt.
-                </p>
-                <a class="btn btn--primary btn--md" href="kursaufbau.html" style="align-self: flex-start">
-                  Kursaufbau ansehen
-                </a>
-              </div>
-              <div class="card card--blue" style="gap: 18px">
-                <div class="card__body">
-                  <p class="fact">
-                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5" /></svg>
-                    <span><strong>Stufe 1:</strong> erstes eigenes Video</span>
-                  </p>
-                  <p class="fact">
-                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5" /></svg>
-                    <span><strong>Stufe 2:</strong> eigene Videos und Fotos machen</span>
-                  </p>
-                  <p class="fact">
-                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5" /></svg>
-                    <span><strong>Stufe 3:</strong> selbständig auf Social Media posten</span>
-                  </p>
-                  <p class="fact">
-                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5" /></svg>
-                    <span><strong>Stufe 4:</strong> ganzer Produktionsprozess mit voller Ausrüstung</span>
-                  </p>
-                </div>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
+      </section>
     </main>
 
     <div id="site-footer"></div>
     <script src="assets/js/data.js"></script>
     <script src="assets/js/app.js"></script>
-    <script src="assets/js/motion.js"></script>
+    <script src="assets/js/path.js"></script>
   </body>
 </html>
