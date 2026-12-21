@@ -55,6 +55,7 @@
       var line = box.querySelector("[data-path-line]");
       var marker = box.querySelector("[data-path-marker]");
       var svg = box.querySelector("svg");
+      var box3d = svg && svg.viewBox && svg.viewBox.baseVal;
       var total = 0;
 
       if (line && line.getTotalLength) {
@@ -73,9 +74,33 @@
         marker: marker,
         svg: svg,
         total: total,
+        viewX: box3d && box3d.width ? box3d.x : 0,
+        viewY: box3d && box3d.width ? box3d.y : 0,
+        viewW: box3d && box3d.width ? box3d.width : 1200,
+        viewH: box3d && box3d.height ? box3d.height : 320,
         origin: marker && marker.parentElement ? marker.parentElement : box,
       };
     });
+
+    function draw(scene, progress) {
+      scene.box.style.setProperty("--pfad-p", progress.toFixed(4));
+      if (scene.line && scene.total) {
+        scene.line.style.strokeDashoffset = String((scene.total * (1 - progress)).toFixed(1));
+      }
+      if (!scene.marker || !scene.line || !scene.total) return;
+      if (!scene.origin.getBoundingClientRect().width) return;
+
+      try {
+        var point = scene.line.getPointAtLength(scene.total * progress);
+        var x = ((point.x - scene.viewX) / scene.viewW) * 100;
+        var y = ((point.y - scene.viewY) / scene.viewH) * 100;
+        scene.marker.style.left = x.toFixed(3) + "%";
+        scene.marker.style.top = y.toFixed(3) + "%";
+        scene.marker.style.opacity = "1";
+      } catch (error) {
+        /* Pfad nicht messbar: Marker bleibt am Startpunkt */
+      }
+    }
 
     function update() {
       var viewport = window.innerHeight || 800;
@@ -85,45 +110,22 @@
         var progress = reduceMotion
           ? 1
           : clamp((viewport * 0.92 - rect.top) / Math.max(rect.height * 1.05, 1), 0, 1);
-
-        scene.box.style.setProperty("--pfad-p", progress.toFixed(4));
-
-        if (scene.line && scene.total) {
-          scene.line.style.strokeDashoffset = String((scene.total * (1 - progress)).toFixed(1));
-        }
-
-        if (!scene.marker || !scene.line || !scene.total) return;
-
-        var originRect = scene.origin.getBoundingClientRect();
-        if (!originRect.width) return;
-
-        try {
-          var point = scene.line.getPointAtLength(scene.total * progress);
-          var matrix = scene.line.getScreenCTM();
-          if (!matrix) return;
-          var x = matrix.a * point.x + matrix.c * point.y + matrix.e - originRect.left;
-          var y = matrix.b * point.x + matrix.d * point.y + matrix.f - originRect.top;
-          scene.marker.style.transform = "translate(" + x.toFixed(1) + "px," + y.toFixed(1) + "px)";
-          scene.marker.style.opacity = "1";
-        } catch (error) {
-          /* Pfad nicht messbar: Marker bleibt am Startpunkt */
-        }
+        draw(scene, progress);
       });
     }
 
-    var pending = false;
-    function request() {
-      if (pending) return;
-      pending = true;
-      window.requestAnimationFrame(function () {
-        pending = false;
-        update();
-      });
+    var last = 0;
+    function onScroll() {
+      var now = Date.now();
+      if (now - last < 16) return;
+      last = now;
+      update();
     }
 
-    window.addEventListener("scroll", request, { passive: true });
-    window.addEventListener("resize", request);
-    window.addEventListener("load", request);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    document.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", update);
+    window.addEventListener("load", update);
     update();
   }
 

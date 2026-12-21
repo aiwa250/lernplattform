@@ -1547,26 +1547,25 @@ tbody tr:last-child td {
   position: absolute;
   top: 0;
   left: 0;
+  z-index: 2;
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 36px;
-  height: 36px;
-  margin: -18px 0 0 -18px;
-  border: 2px solid var(--accent-blue);
+  width: 40px;
+  height: 40px;
   border-radius: 50%;
-  background: #fff;
-  color: var(--blue-900);
-  box-shadow: 0 8px 20px rgba(4, 126, 223, 0.25);
+  background: var(--brand-gradient);
+  color: #fff;
+  box-shadow: 0 8px 22px rgba(4, 126, 223, 0.35), 0 0 0 4px rgba(255, 255, 255, 0.9);
+  transform: translate(-50%, -50%);
   opacity: 0;
-  will-change: transform;
 }
 
 .lernpfad__marker::after {
   content: "";
   position: absolute;
-  inset: -8px;
-  border: 1px solid rgba(4, 126, 223, 0.35);
+  inset: -9px;
+  border: 2px solid rgba(4, 126, 223, 0.45);
   border-radius: 50%;
   animation: marker-pulse 2.6s ease-out infinite;
 }

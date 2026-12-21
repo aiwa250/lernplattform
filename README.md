@@ -60,8 +60,10 @@ Angelehnt an das Original:
 Alles ohne Bibliothek, `assets/js/motion.js`:
 
 - **Lernpfad auf der Startseite:** Der SVG-Pfad zeichnet sich beim Scrollen (`stroke-dashoffset`, berechnet über
-  `getTotalLength()`), ein Marker folgt der Linie über `getPointAtLength()` und `getScreenCTM()` – pro Scroll-Frame
-  per `requestAnimationFrame` gedrosselt.
+  `getTotalLength()`), ein Marker folgt der Linie: `getPointAtLength()` liefert den Punkt in Nutzerkoordinaten, der
+  über die `viewBox` in Prozent der Bühne umgerechnet wird (`left`/`top`). Bewusst ohne `getScreenCTM()`, weil dessen
+  Bezugssystem zwischen den Engines abweicht. Aktualisiert wird synchron im `scroll`-Listener mit 16-ms-Grenze, nicht
+  über `requestAnimationFrame` – rAF-Callbacks sind in manchen Engines gedrosselt, dann friert der Marker ein.
 - **Reveal:** `[data-reveal]`-Elemente blenden beim Eintritt in den Viewport ein (`IntersectionObserver`), Staffelung
   über `--reveal-delay`.
 - **Hero:** Titel und Bild laufen einmalig ein (CSS-`@keyframes`).
